@@ -161,7 +161,7 @@ const NavMenu = () => {
                 <div className="links-content">
                   <div className="links-info">
                     <div className="links-name">{link.name}</div>
-                     <div className="links-name">{link.name}</div>
+                     <div className="links-name">{link.name}2</div>
                   </div>
                   <div className="links-icon">{link.icon}</div>
                 </div>
